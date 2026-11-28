@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    USB device filter for printer detection.
+
+    This filter is used in AndroidManifest.xml to auto-launch the app when a printer
+    is connected. It matches devices with USB_CLASS_PRINTER (0x07).
+
+    Note: Some thermal printers report as USB_CLASS_PER_INTERFACE (0x00) at the device level,
+    so UsbPrinterManager also checks interface classes for comprehensive detection.
+-->
+<resources>
+    <!-- USB Printer Class (0x07) -->
+    <usb-device class="7" />
+</resources>

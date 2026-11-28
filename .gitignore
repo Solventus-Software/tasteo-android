@@ -1,0 +1,34 @@
+# Android/Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+*.hprof
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.dex
+*.class
+*.log
+*.tmp
+
+# Kotlin
+*.kotlin_module
+
+# Mac
+.DS_Store
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+*.local
+
+# IDE
+.vscode/
+*.code-workspace
